@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 同步运行产生的本地数据
+.wsync/
+sync.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
